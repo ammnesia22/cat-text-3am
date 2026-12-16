@@ -6,4 +6,4 @@ A tiny program that writes one original one-line text from a cat at 3 a.m. to /o
 ![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ammnesia22/cat-text-3am/rank.svg)
 ![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ammnesia22/cat-text-3am/reward.svg)
 
-Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60
+[Enter this bounty on make.fun](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
